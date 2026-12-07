@@ -4,7 +4,7 @@ The module writes the summary to the Data folder; a Discord bot on the same comp
 
 ## With the Foundry VTT Discord integration bot
 
-The [Foundry VTT Discord integration](https://github.com/dxcufgb/FoundryVTT-discord-integration) bot reads these files and posts the summaries; see its [Session Summaries](https://github.com/dxcufgb/FoundryVTT-discord-integration/wiki/Session-Summaries) page.
+The [Foundry VTT Discord integration](https://github.com/dxcufgb/FoundryVTT-discord-integration) bot reads these files and posts the summaries; see its [Session Summaries](https://github.com/dxcufgb/FoundryVTT-discord-integration/wiki/Session-Summaries) page. The bot posts when the world goes back to the setup screen, to the channel of every campaign bound to the world, and only sessions that ended within the last 24 hours (changeable on the bot's admin page; not an **Export now** mid-session). So end the session, then return to setup.
 
 ## Reading it from a bot (Node, discord.js)
 
